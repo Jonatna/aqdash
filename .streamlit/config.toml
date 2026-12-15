@@ -1,0 +1,10 @@
+[browser]
+# Do not send Streamlit's own usage statistics anywhere.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#2b7a9e"

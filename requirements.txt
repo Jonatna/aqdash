@@ -1,0 +1,6 @@
+streamlit==1.61.1
+pandas==2.3.3
+plotly==6.9.0
+requests==2.32.3
+pytest==8.4.2
+black==24.4.2

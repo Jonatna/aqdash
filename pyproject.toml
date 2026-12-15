@@ -1,0 +1,12 @@
+[project]
+name = "air-quality-dashboard"
+version = "1.0.0"
+description = "Interactive Streamlit dashboard of air quality and weather in Polish cities (2024)."
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
