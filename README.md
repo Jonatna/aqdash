@@ -59,7 +59,7 @@ does not measure emission sources.
 Requires Python 3.10 or newer.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Jonatna/aqdash
 cd air-quality-dashboard
 python -m venv .venv
 # Windows:
